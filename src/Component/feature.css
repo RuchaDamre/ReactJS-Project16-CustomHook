@@ -1,0 +1,9 @@
+body {
+    text-align: center;
+}
+
+#btn {
+    cursor: pointer;
+    padding: 7px;
+    margin: 10px;
+}
